@@ -1,0 +1,10 @@
+<resources>
+    <string name="text_devinez">Devinez le nombre secret (1 à 100)</string>
+    <string name="nombre_plus_grand">Le nombre est plus grand</string>
+    <string name="nombre_plus_petit">Le nombre est plus petit</string>
+    <string name="bravo">Bravo ! Vous avez deviné le nombre secret !</string>
+    <string name="essai_numero">Essai numéro: </string>
+    <string name="str_score">Score:</string>
+    <string name="str_nouvel_essai">Nouvelle Partie ?</string>
+    <string name="app_name">RandomNBR</string>
+</resources>
